@@ -1,0 +1,7 @@
+{
+  "name": "New Horizon Knowledge Base",
+  "description": "A dynamic multi-tenant knowledge base solution for outsourcing call centers, featuring AI-powered search, project-based access control, and real-time agent assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
